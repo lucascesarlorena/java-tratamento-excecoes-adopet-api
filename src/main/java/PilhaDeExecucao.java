@@ -10,16 +10,22 @@ public class PilhaDeExecucao {
     public static void metodo2() {
         System.out.println("[Inicio] - metodo2");
 
-        Usuario usuario = new Usuario("Vinicius");
-        System.out.println(usuario.nome);
+        Usuario usuario = null;
+
+            System.out.println(usuario.nome);
+
 
         System.out.println("[Fim] - metodo2");
     }
 
     public static void main(String[] args) {
         System.out.println("[Inicio] - main");
+        try{
+            metodo1();
+        } catch (NullPointerException ex) {
+            System.out.println("Usuario nao encontrado");
+        }
 
-        metodo1();
 
         System.out.println("[Fim] - main");
     }
